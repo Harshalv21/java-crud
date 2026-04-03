@@ -1,0 +1,90 @@
+# 🧾 Java CRUD Application
+
+## 📌 Project Overview
+
+This is a simple **Java CRUD (Create, Read, Update, Delete)** application that allows users to manage data using basic database operations.
+
+The project demonstrates core backend concepts such as database connectivity, SQL operations, and structured Java programming.
+
+---
+
+## 🚀 Features
+
+* ➕ Create new records
+* 📖 Read / view existing records
+* ✏️ Update existing data
+* ❌ Delete records
+
+---
+
+## 🛠️ Tech Stack
+
+* **Java**
+* **JDBC (Java Database Connectivity)**
+* **MySQL Database**
+* **Eclipse / VS Code**
+
+---
+
+## 📂 Project Structure
+
+```
+java-crud/
+│
+├── src/
+│   └── (Java source files)
+│
+├── .gitignore
+├── README.md
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Harshalv21/java-crud.git
+```
+
+2. Open the project in your IDE (Eclipse / VS Code)
+
+3. Configure your database:
+
+   * Create a MySQL database
+   * Update DB credentials in your Java file
+
+4. Run the main Java file
+
+---
+
+## 🧪 Example Operations
+
+* Insert new employee data
+* Display all records
+* Update employee salary
+* Delete employee by ID
+
+---
+
+---
+
+## 📚 Learning Outcomes
+
+* Understanding CRUD operations
+* Working with JDBC
+* Connecting Java with MySQL
+* Writing structured backend logic
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this repo and improve it!
+
+---
+
+## ⭐ Acknowledgment
+
+This project is created for learning and practice purposes.
